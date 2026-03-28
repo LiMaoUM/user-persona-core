@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[oc]
+*.egg-info
+.venv
+venv/
+env/
+*.pyc
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Environment
+.env
+.env.local
+.python-version
+
+# Data and Results (user-generated)
+data/*
+!data/.gitkeep
+results/
+*.csv
+*.json
+*.log
+outputs/
+
+# Experiment results
+experiments/
+ablation_results/
+external_survey_results/
+epstein_study_results/
+venezuela_study_results/
+
+# Logs
+*.log
+logs/
+nohup.out
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# OS
+Thumbs.db
+.DS_Store

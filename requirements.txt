@@ -1,0 +1,26 @@
+# Core LLM providers
+anthropic>=0.74.1
+openai>=2.8.1
+google-generativeai>=0.8.5
+vllm>=0.11.0
+
+# Data & Analysis
+pandas>=2.3.3
+numpy>=1.26.0
+
+# Models & Validation
+pydantic>=2.12.4
+scikit-learn>=1.8.0
+xgboost>=3.1.2
+statsmodels>=0.14.6
+seaborn>=0.13.2
+matplotlib>=3.10.8
+
+# Utilities
+python-dotenv>=1.2.1
+json-repair>=0.54.2
+ddgs>=9.10.0
+
+# Optional: Jupyter
+ipykernel>=7.1.0
+ipywidgets>=8.1.8
